@@ -2,6 +2,6 @@ When you first time to use my app you have to create "user" whitch in my app mea
 
 ![img](https://imgur.com/OBaVlYN.png)
 
-After that you are free to use my app, First you should try to add some money to your card whitch can be done by 
+After that you are free to use my app, First you should try to add some money to your card whitch can be done by inserting yor card number you made before and any sum you want to add your card to "amounth to deposit" field and pressing "deposit button".
 
 ![img](https://imgur.com/aeMguan.png)
