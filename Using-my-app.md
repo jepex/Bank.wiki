@@ -5,3 +5,7 @@ When you first time to use my app you have to create "user" whitch in my app mea
 After that you are free to use my app, First you should try to add some money to your card whitch can be done by inserting yor card number you made before and any sum you want to add your card to "amounth to deposit" field and pressing "deposit button".
 
 ![img](https://imgur.com/aeMguan.png)
+
+Then i suggest that you try to check balance your cardby by enterting your card number at cardnumber field and pressing "check balance button". 
+
+![img](https://imgur.com/AIINPoT.png)
