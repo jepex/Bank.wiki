@@ -13,3 +13,5 @@ Then i suggest that you try to check balance your cardby by enterting your card 
 Finally you can delete your card by entering your card number to correct field and pressing "Delete card button" 
 
 ![img](https://imgur.com/T2LgiGC.png)
+
+Hope you like my app :)
