@@ -1,3 +1,7 @@
 When you first time to use my app you have to create "user" whitch in my app means card number. you can use any number's you want. Insert number combination you want to folowing textbox and press button below. Without that you cannot use my app!
 
 ![img](https://imgur.com/OBaVlYN.png)
+
+After that you are free to use my app, First you should try to add some money to your card whitch can be done by 
+
+![img](https://imgur.com/aeMguan.png)
