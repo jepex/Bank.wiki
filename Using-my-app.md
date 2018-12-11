@@ -9,3 +9,7 @@ After that you are free to use my app, First you should try to add some money to
 Then i suggest that you try to check balance your cardby by enterting your card number at cardnumber field and pressing "check balance button". 
 
 ![img](https://imgur.com/AIINPoT.png)
+
+Finally you can delete your card by entering your card number to correct field and pressing "Delete card button" 
+
+![img](https://imgur.com/T2LgiGC.png)
